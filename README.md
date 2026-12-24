@@ -1,343 +1,205 @@
 <div align="center">
 
-# PinkFileManager
+![✿ PinkFileManager](docs/banners/header.svg)
 
-#### A softer way to manage your files.
+![Java](https://img.shields.io/badge/Java-11%2B-e75a8d?style=for-the-badge)
+![UI](https://img.shields.io/badge/UI-Swing-8fae7a?style=for-the-badge)
+![Encryption](https://img.shields.io/badge/Encryption-AES--256--GCM-d9779f?style=for-the-badge)
+![Dependencies](https://img.shields.io/badge/Dependencies-none-a3b88c?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-c9a66b?style=for-the-badge)
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+A desktop file manager written in pure Java (Swing), dressed in light pink and beige green,<br>and contained in a single source file.
 
-**JAVA 11+**　 /　 **SWING UI**　 /　 **AES-256-GCM**
+**Created by Crystelle Villanueva** 🌷
 
-**ZERO DEPENDENCIES**　 /　 **MIT LICENSE**
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-A desktop file manager written in pure Java, featuring a soft pink,  
-beige, and sage green interface, all contained in a single source file.
-
-**Created by Crystelle Villanueva**
-
-<br>
-
-[About](#about) · [Features](#features) · [Getting Started](#getting-started)  
-[Screenshots](#screenshots) · [User Guide](#user-guide) · [Security](#security-notes)  
-[FAQ](#faq) · [Project Structure](#project-structure) · [License](#license)
-
-<br>
-
-<img src="docs/01-landing.png" alt="PinkFileManager landing page" width="95%">
+[🌸 About](#about) · [🌿 Features](#features) · [🚀 Start](#start) · [📸 Screens](#screens) · [📖 Guide](#guide) · [🔐 Security](#security) · [❓ FAQ](#faq)
 
 </div>
 
----
+![Landing page](docs/01-landing.png)
 
-## About
+<a id="about"></a>
 
-<div align="center">
-
-*File management doesn't have to look boring.*
-
-</div>
-
-PinkFileManager is a lightweight desktop application designed to make everyday file management more pleasant. It combines file organization, text editing, encryption, compression, and a secret vault in a single application.
-
-Its interface uses soft pink, warm beige, and sage green to create a cozy and approachable desktop experience.
+![🌸 About](docs/banners/about.svg)
 
 | | |
-| :--- | :--- |
-| **Purpose** | Manage, organize, protect, and compress files in one place. |
-| **Audience** | Students, creatives, and everyday computer users. |
-| **Technology** | Pure Java with Swing. |
-| **Design** | Soft pastel colors and a switchable theme. |
-| **Architecture** | Single source file with no external dependencies. |
+| --- | --- |
+| 🎯 **Purpose** | Manage files and folders, and protect, hide and compress them in one place. |
+| 👩‍🎨 **Who it’s for** | Students, creatives and everyday computer users. |
+| 💗 **Why it exists** | To show that file management can be friendly and lovely to look at while still keeping private files protected. |
 
----
+<a id="features"></a>
 
-## Design Identity
+![🌿 Features](docs/banners/features.svg)
 
-<div align="center">
+| Area | What you can do |
+| --- | --- |
+| 🗂️ **Organize** | Create, open, edit, rename and delete files and folders |
+| ✂️ **Move around** | Copy, cut, paste, and drag and drop |
+| 🔎 **Find and inspect** | Search and view properties |
+| 🔐 **Protect** | Password-based file encryption (AES-256-GCM, PBKDF2) |
+| 🙈 **Hide** | Secret vault with hide and unhide |
+| 🗜️ **Compress** | ZIP compression and extraction |
+| 🎨 **Personalize** | Pink and green theme switch |
 
-### The Color Palette
+<a id="start"></a>
 
-| Soft Pink | Dusty Rose | Sage Green | Warm Beige |
-| :---: | :---: | :---: | :---: |
-| `#F8C8DC` | `#D9779F` | `#C9D8B6` | `#F5E9D8` |
+![🚀 Getting started](docs/banners/start.svg)
 
-*Soft tones, simple controls, and a comfortable workspace.*
+**You need:** JDK 11 or newer. No other libraries.
 
-</div>
-
----
-
-## Features
-
-| Category | Functionality |
-| :--- | :--- |
-| **File Management** | Create, open, edit, rename, and delete files and folders. |
-| **File Operations** | Copy, cut, paste, and drag and drop items. |
-| **Search** | Find files and inspect their properties. |
-| **Encryption** | Password-based AES-256-GCM encryption with PBKDF2. |
-| **Secret Vault** | Hide and unhide files through a dedicated vault. |
-| **Compression** | Compress files into ZIP archives and extract them. |
-| **Themes** | Switch between pink and green interface themes. |
-| **Text Editor** | Open and edit text files directly within the application. |
-
----
-
-## Getting Started
-
-### Requirements
-
-- JDK 11 or newer
-- No external libraries
-- No additional dependencies
-
-### 01 — Check Java
+**1. Check your Java version**
 
 ```bash
 java -version
 ```
 
-### 02 — Run the Application
-
-Open a terminal inside the project folder and execute:
+**2. From the project folder, run the app**
 
 ```bash
 java PinkFileManager.java
 ```
 
-### 03 — Sign In
-
-Use the following demonstration account:
+**3. Sign in with the demo account**
 
 | Username | Password |
 | :---: | :---: |
 | `admin` | `admin` |
 
-> [!TIP]
-> When using the application for the first time, test its features using copies of files in a temporary folder.
+> 🌱 **First time?** Try everything on copies of files in a test folder.
 
----
+<a id="screens"></a>
 
-## Screenshots
+![📸 Screenshots](docs/banners/screens.svg)
 
-<div align="center">
+### 🗂️ File manager
+Your main space for browsing and managing files.
 
-### Application Preview
+![File manager](docs/02-file-manager.png)
 
-*An overview of the application's interface and functionality.*
+### 📁 Create a folder
+Start a new folder to keep things tidy.
 
-</div>
+![Create a folder](docs/03-create-folder.png)
 
-### 01 — File Manager
+### 📝 Edit a text file
+Open and edit text without leaving the app.
 
-The main workspace for browsing, organizing, and managing files and folders.
+![Edit a text file](docs/04-text-editor.png)
 
-<div align="center">
-  <img src="docs/02-file-manager.png" alt="File manager interface" width="90%">
-</div>
+### 🔐 Encrypt a file
+Set a password to lock a file.
 
-### 02 — Create a Folder
+![Encrypt a file](docs/05-encrypt.png)
 
-Create new folders directly from the application.
+### 🙈 Secret vault
+See hidden items and bring them back.
 
-<div align="center">
-  <img src="docs/03-create-folder.png" alt="Create folder dialog" width="85%">
-</div>
+![Secret vault](docs/06-secret-vault.png)
 
-### 03 — Text Editor
+### 🗜️ Compress to ZIP
+Bundle selected items into one archive.
 
-Open and edit text files without leaving the application.
+![Compress to ZIP](docs/07-compress-zip.png)
 
-<div align="center">
-  <img src="docs/04-text-editor.png" alt="Built-in text editor" width="85%">
-</div>
 
-### 04 — File Encryption
+<a id="guide"></a>
 
-Protect individual files using password-based encryption.
+![📖 How to use](docs/banners/guide.svg)
 
-<div align="center">
-  <img src="docs/05-encrypt.png" alt="File encryption dialog" width="85%">
-</div>
+| Task | Steps |
+| --- | --- |
+| 🔒 Encrypt | Select a file, press **Encrypt** and set a password. |
+| 🔓 Decrypt | Select the `.enc` file and press **Decrypt**. |
+| 🙈 Hide | Select items and press **Hide**. |
+| 👀 Unhide | Press **Open Vault**, select items, then **Unhide**. |
+| 🗜️ Compress | Select items and press **Compress ZIP**. |
+| 📦 Extract | Select a `.zip` file and press **Extract ZIP**. |
 
-### 05 — Secret Vault
+### 💞 Keeping a private file safe
+Encrypt first, then hide. Hiding alone does not encrypt.
 
-Browse hidden files and restore them when needed.
-
-<div align="center">
-  <img src="docs/06-secret-vault.png" alt="Secret vault interface" width="85%">
-</div>
-
-### 06 — ZIP Compression
-
-Bundle selected files and folders into a ZIP archive.
-
-<div align="center">
-  <img src="docs/07-compress-zip.png" alt="ZIP compression dialog" width="85%">
-</div>
-
----
-
-## User Guide
-
-| Task | Instructions |
-| :--- | :--- |
-| **Encrypt** | Select a file, press **Encrypt**, and set a password. |
-| **Decrypt** | Select the `.enc` file and press **Decrypt**. |
-| **Hide** | Select items and press **Hide**. |
-| **Unhide** | Press **Open Vault**, select items, and press **Unhide**. |
-| **Compress** | Select items and press **Compress ZIP**. |
-| **Extract** | Select a `.zip` file and press **Extract ZIP**. |
-
-### Private File Workflow
-
-Encrypt sensitive files before hiding them inside the vault.
-
-```text
-  Original File
-       |
-       v
-  Set a Password
-       |
-       v
-  Encrypted File (.enc)
-       |
-       v
-  Secret Vault
+```mermaid
+flowchart LR
+    A[📄 Your file] -->|Encrypt| B[🔐 .enc file]
+    B -->|Hide| C[🙈 Secret vault]
+    C -->|Unhide| D[🔐 .enc file]
+    D -->|Decrypt| E[📄 Your file]
+    classDef pink fill:#f8c8dc,stroke:#8a2d56,color:#4a1830
+    classDef green fill:#c9d8b6,stroke:#3f5a36,color:#22331d
+    class A,E pink
+    class B,C,D green
 ```
 
-To restore the original file, unhide it and decrypt it using the correct password.
+<a id="security"></a>
 
-> [!IMPORTANT]
-> Hiding a file does not encrypt it. Always encrypt sensitive files before placing them inside the vault.
-
----
-
-## Security Notes
+![🔐 Security notes](docs/banners/security.svg)
 
 > [!WARNING]
-> Forgotten encryption passwords cannot be recovered. Deleting files is permanent. Always maintain backups of important files.
+> A forgotten encryption password **cannot be recovered**, and deleting is **permanent**. Keep backups of important files.
 
-| Topic | Details |
-| :--- | :--- |
-| **Encryption** | AES-256-GCM with password-based key derivation using PBKDF2. |
-| **Demo Login** | The `admin` / `admin` credentials are visible in the source code and are intended for demonstration only. |
-| **Vault Location** | The vault is stored in the `.pinkvault` folder inside the user's home directory. |
-| **Vault Password** | The password restriction applies within the application only. |
-| **Hidden Files** | Files are not automatically encrypted when moved into the vault. |
-| **File Size Limit** | Individual files up to 200 MB can be encrypted. |
+| Topic | What to know |
+| --- | --- |
+| 🔑 Demo login | `admin` / `admin` is for demonstration only and is visible in the source code. It does not protect your files. |
+| 🗄️ Vault | A `.pinkvault` folder in your home directory. Its password only applies inside this app. |
+| 👁️ Hidden files | Files in the vault are **not encrypted**. Encrypt sensitive files before hiding them. |
+| 📏 Size limit | Encryption works on single files up to 200 MB. |
 
----
+<a id="faq"></a>
 
-## FAQ
+![❓ FAQ](docs/banners/faq.svg)
 
 <details>
-<summary><b>Do I need to compile the application first?</b></summary>
+<summary><b>Do I need to compile it first?</b></summary>
 
-<br>
+No. JDK 11 and newer can run a single source file directly.
 
-No. JDK 11 and newer support running a single Java source file directly.
+</details>
 
-```bash
-java PinkFileManager.java
+<details>
+<summary><b>Can I encrypt a whole folder at once?</b></summary>
+
+Encryption works on single files. You could compress the folder to ZIP first, then encrypt the ZIP if it is 200 MB or less.
+
+</details>
+
+<details>
+<summary><b>Is a hidden file safe from other people?</b></summary>
+
+Not by itself. Someone with access to your computer can open the `.pinkvault` folder outside the app.
+
+</details>
+
+<details>
+<summary><b>I forgot my encryption password.</b></summary>
+
+It cannot be recovered. Use a backup copy if you have one.
+
+</details>
+
+
+<a id="structure"></a>
+
+![🌳 Project structure](docs/banners/structure.svg)
+
 ```
-
-</details>
-
-<details>
-<summary><b>Can I encrypt an entire folder?</b></summary>
-
-<br>
-
-Encryption operates on individual files. You can compress a folder into a ZIP archive first and then encrypt the archive, provided it does not exceed 200 MB.
-
-</details>
-
-<details>
-<summary><b>Are files inside the secret vault encrypted?</b></summary>
-
-<br>
-
-No. The vault hides files within the application's interface, but it does not automatically encrypt them.
-
-Encrypt sensitive files before hiding them.
-
-</details>
-
-<details>
-<summary><b>Can someone access the vault outside the application?</b></summary>
-
-<br>
-
-Yes. Someone with access to your computer may access the `.pinkvault` directory directly.
-
-The vault's application-level password is not a substitute for encryption.
-
-</details>
-
-<details>
-<summary><b>What happens if I forget my encryption password?</b></summary>
-
-<br>
-
-The encryption password cannot be recovered. You will need a backup of the original file.
-
-</details>
-
-<details>
-<summary><b>Does the application require external libraries?</b></summary>
-
-<br>
-
-No. PinkFileManager uses Java Swing and standard Java libraries.
-
-</details>
-
----
-
-## Project Structure
-
-```text
 PinkFileManager/
-├── PinkFileManager.java
-├── README.md
-├── LICENSE
+├── PinkFileManager.java   # the whole application
+├── README.md              # you are here
+├── LICENSE                # MIT License
 └── docs/
-    ├── 01-landing.png
-    ├── 02-file-manager.png
-    ├── 03-create-folder.png
-    ├── 04-text-editor.png
-    ├── 05-encrypt.png
-    ├── 06-secret-vault.png
-    └── 07-compress-zip.png
+    ├── banners/           # section banners
+    └── 01 to 07 *.png     # screenshots
 ```
 
-| File | Description |
-| :--- | :--- |
-| `PinkFileManager.java` | Complete application source code. |
-| `README.md` | Project documentation. |
-| `LICENSE` | MIT License. |
-| `docs/` | Application screenshots. |
+<a id="license"></a>
 
----
+![📜 License](docs/banners/license.svg)
 
-## License
-
-This project is released under the [MIT License](LICENSE).
-
----
+Released under the [MIT License](LICENSE).
 
 <div align="center">
 
-### PinkFileManager
-
-*Simple. Organized. Personal.*
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-**Crystelle Villanueva**
-
-*Made with Java and a love for thoughtful design.*
+✿ Made with care by **Crystelle Villanueva** ✿
 
 </div>
